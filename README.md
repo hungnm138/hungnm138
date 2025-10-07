@@ -15,7 +15,7 @@
 </div>
 
 
-💻 I am a Software Engineer and working at [Lecle Vietnam](https://lecle.vn) as a Mobile Team Leader currently.
+💻 I am a Software Engineer and working at [Kaira Vietnam](https://kaira.vn) as a Product Manager currently.
 
 📚 An instructor at [Devera Academy](https://devera.vn).
 
