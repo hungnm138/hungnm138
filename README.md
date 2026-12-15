@@ -34,7 +34,7 @@
 
 <p>
   <a href="https://hungnm.dev"><img alt="Portfolio: work history, 12 app demos and a small 3D archipelago you can explore. hungnm.dev" src="assets/profile/card-portfolio.svg" width="49%"></a>
-  <a href="https://lab.hungnm.dev"><img alt="Vibe Coding Lab: 341 browser demos written by AI coding models from my own prompt library. lab.hungnm.dev" src="assets/profile/card-lab.svg" width="49%"></a>
+  <a href="https://lab.hungnm.dev"><img alt="Vibe Coding Lab: 344 browser demos written by AI coding models from my own prompt library. lab.hungnm.dev" src="assets/profile/card-lab.svg" width="49%"></a>
 </p>
 
 <p>
