@@ -1,19 +1,11 @@
-<p align="center">
-  <img src="assets/cover-memoji.png" />
+<p>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/banner-narrow-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/profile/banner-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/banner-dark.svg">
+    <img alt="Hùng Nguyễn, Technical Project Manager. I run software projects. For ten years before that, I built them." src="assets/profile/banner-light.svg" width="100%">
+  </picture>
 </p>
-
-<h1 align="center"> 𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫𝐞, 𝐟𝐞𝐥𝐥𝐨𝐰 <𝚌𝚘𝚍𝚎𝚛𝚜/>! <img src="assets/hi.webp" width="30"/> </h1>
-
-<p align="center">
-  <img src="assets/badge-awesome.svg" alt="Awesome Badge"/>
-  <a href="https://en.wikipedia.org/wiki/Homo_sapiens"> <img src="https://img.shields.io/badge/Species-Homo_sapiens-success?style=flat-square&logo=mailchimp&logoColor=white"></a>
-  <a href="https://en.wikipedia.org/wiki/Life"><img src="https://img.shields.io/badge/Status-Stable-success?style=flat-square&logo=gravatar&logoColor=white"></a>
-</p>
-
-<div>
-<img align="right" alt="GIF" src="assets/coding.webp" width="300" />
-</div>
-
 
 🌐 Portfolio: **[hungnm.dev](https://hungnm.dev)**
 
@@ -29,34 +21,42 @@
 
 🏝️ Living in Vietnam 🇻🇳
 
-<img src="assets/coin.webp" width="15"/> True Story: My smartness 💡 lies in my laziness 😴
+🪙 True Story: My smartness 💡 lies in my laziness 😴
 
-<img src="assets/medal.webp" width="15"/> Have a look at my Repos💡 & do Leave a STAR⭐️ if you like my work👨‍💻.
+🏅 Have a look at my Repos💡 & do Leave a STAR⭐️ if you like my work👨‍💻.
 
-## 🛠️ What I'm building
-
-- **[hungnm.dev](https://hungnm.dev)**: my portfolio, with 12 app demos and a small 3D archipelago you can explore. Astro and three.js on Cloudflare Workers.
-- **[lab.hungnm.dev](https://lab.hungnm.dev)**: Vibe Coding Lab, 300+ browser games and visual studies built with AI coding agents.
-
-<p align="center">
-  <img src="assets/divider.webp" >
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/title-building-dark.svg">
+    <img alt="What I'm building" src="assets/profile/title-building-light.svg" height="52">
+  </picture>
 </p>
 
-<h1> My Skills <img src="assets/skills.webp" width="40" style="margin-bottom:-8px"/> </h1>
+<p>
+  <a href="https://hungnm.dev"><img alt="Portfolio: work history, 12 app demos and a small 3D archipelago you can explore. hungnm.dev" src="assets/profile/card-portfolio.svg" width="49%"></a>
+  <a href="https://lab.hungnm.dev"><img alt="Vibe Coding Lab: 341 browser demos written by AI coding models from my own prompt library. lab.hungnm.dev" src="assets/profile/card-lab.svg" width="49%"></a>
+</p>
 
-## 👉 Product & delivery
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/title-skills-dark.svg">
+    <img alt="Skills" src="assets/profile/title-skills-light.svg" height="52">
+  </picture>
+</p>
+
+#### Product & delivery
 
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white)
 
-## 👉 AI-assisted delivery
+#### AI-assisted delivery
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 
-## 👉 Mobile
+#### Mobile
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -65,7 +65,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
 
-## 👉 Back-end & cloud
+#### Back-end & cloud
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -73,12 +73,6 @@
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-
-<p align="center">
-  <img src="assets/astro_cat.webp" width="50">
-  Me as a code... 
-  <img src="assets/dev_boy.webp" width="50">
-</p>
 
 ```dart
 import 'package:awesome.dart' as hungnm;
@@ -90,11 +84,12 @@ const ai = ["Claude", "MCP", "AI-driven E2E testing"];
 hungnm.skills.addAll([...product, ...mobile, ...ai]);
 ```
 
-<p align="center">
-  <img src="assets/divider.webp" >
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/title-contact-dark.svg">
+    <img alt="Contact" src="assets/profile/title-contact-light.svg" height="52">
+  </picture>
 </p>
-
-<h1> Contact Me <img src="assets/handshake.webp" width="100" style="margin-bottom:-8px"/> </h1>
 
 <a target="_blank" href="https://hungnm.dev"><img alt="Website: hungnm.dev" src="https://img.shields.io/badge/-hungnm.dev-000000?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBkPSJNMTI4LDI0aDBBMTA0LDEwNCwwLDEsMCwyMzIsMTI4LDEwNC4xMiwxMDQuMTIsMCwwLDAsMTI4LDI0Wm04Ny42Miw5NkgxNzUuNzlDMTc0LDgzLjQ5LDE1OS45NCw1Ny42NywxNDguNDEsNDIuNEE4OC4xOSw4OC4xOSwwLDAsMSwyMTUuNjMsMTIwWk05Ni4yMywxMzZoNjMuNTRjLTIuMzEsNDEuNjEtMjIuMjMsNjcuMTEtMzEuNzcsNzdDMTE4LjQ1LDIwMy4xLDk4LjU0LDE3Ny42LDk2LjIzLDEzNlptMC0xNkM5OC41NCw3OC4zOSwxMTguNDYsNTIuODksMTI4LDQzYzkuNTUsOS45MywyOS40NiwzNS40MywzMS43Nyw3N1ptNTIuMTgsOTMuNmMxMS41My0xNS4yNywyNS41Ni00MS4wOSwyNy4zOC03Ny42aDM5Ljg0QTg4LjE5LDg4LjE5LDAsMCwxLDE0OC40MSwyMTMuNloiLz48L3N2Zz4%3D"></img></a>
 &emsp;
@@ -108,11 +103,13 @@ hungnm.skills.addAll([...product, ...mobile, ...ai]);
 &emsp;
 <a href="https://facebook.com/hungnm138"><img alt="Facebook" src="https://img.shields.io/badge/facebook-%2320A1F1.svg?&style=for-the-badge&logo=facebook&logoColor=white"/></a>
 
-<p align="center">
-  <img src="assets/divider.webp" >
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/title-fun-dark.svg">
+    <img alt="Fun fact" src="assets/profile/title-fun-light.svg" height="52">
+  </picture>
 </p>
 
-<img src="assets/coin.webp" width="15"/> Fun fact:
 I once solved the world's oldest question with a single line of Dart
 
 ```dart
