@@ -17,11 +17,15 @@
 
 🌐 Portfolio: **[hungnm.dev](https://hungnm.dev)**
 
-💻 I am a Software Engineer and working at [Kaira Vietnam](https://kaira.vn) as a Product Manager currently.
+💼 Technical Project Manager at [Kaira Vietnam](https://kaira.vn) in Ho Chi Minh City. I turn client requests into specs, triage defects and plan releases, for client products and for our own AI products.
 
-📚 An instructor at [Devera Academy](https://devera.vn).
+📱 Flutter developer and mobile team lead at Lecle since 2016: 27 mobile apps shipped, six of them end to end.
 
-👨‍🎓 Attained the Bachelor's Degree from [University of Science](https://en.hcmus.edu.vn/) and a Master's Degree after graduating from [Soongsil University](https://eng.ssu.ac.kr/).
+🤖 These days I work with AI agents: an intake pipeline for client requests, AI-driven end-to-end tests, and a lab of 300+ web demos.
+
+👨‍🏫 I used to teach Flutter at [Devera Academy](https://devera.vn). The course sample apps are in my repos.
+
+👨‍🎓 Bachelor's degree from [University of Science](https://en.hcmus.edu.vn/) and a Master's degree from [Soongsil University](https://eng.ssu.ac.kr/) in Seoul.
 
 🏝️ Living in Vietnam 🇻🇳
 
@@ -29,68 +33,46 @@
 
 <img src="assets/medal.webp" width="15"/> Have a look at my Repos💡 & do Leave a STAR⭐️ if you like my work👨‍💻.
 
+## 🛠️ What I'm building
+
+- **[hungnm.dev](https://hungnm.dev)**: my portfolio, with 12 app demos and a small 3D archipelago you can explore. Astro and three.js on Cloudflare Workers.
+- **[lab.hungnm.dev](https://lab.hungnm.dev)**: Vibe Coding Lab, 300+ browser games and visual studies built with AI coding agents.
+
 <p align="center">
   <img src="assets/divider.webp" >
 </p>
 
 <h1> My Skills <img src="assets/skills.webp" width="40" style="margin-bottom:-8px"/> </h1>
 
-## 👉 Programming languages
+## 👉 Product & delivery
 
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-007ACC?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-483699?style=for-the-badge&logo=obsidian&logoColor=white)
 
-## 👉 Mobile Development
+## 👉 AI-assisted delivery
 
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+
+## 👉 Mobile
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![IOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
-![Material UI](https://img.shields.io/badge/materialui-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
 
-## 👉 Databases & Cloud Hosting
+## 👉 Back-end & cloud
 
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=ffffff)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-
-![SQLite](https://img.shields.io/badge/sqlite-003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![Microsoft Sql Server](https://img.shields.io/badge/-Sql%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=ffffff)
-![MongoDb](https://img.shields.io/badge/mongodb-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-
-## 👉 Software & Tools
-
-![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=ffffff)
-![Jetbrain](https://img.shields.io/badge/jetbrains%20IDE-000000.svg?style=for-the-badge&logo=jetbrains&logoColor=white)
-
-![Git](https://img.shields.io/badge/-Git-%23F05032?style=for-the-badge&logo=git&logoColor=%23ffffff)
-![GitLab](https://img.shields.io/badge/-GitLab-FCA121?style=for-the-badge&logo=gitlab)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)
-
-![Windows](https://img.shields.io/badge/-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=ffffff)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Mac OS](https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=macos&logoColor=F0F0F0)
-
-![Postman](https://img.shields.io/badge/postman-FF6C37.svg?style=for-the-badge&logo=postman&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-
-![Slack](https://img.shields.io/badge/-Slack-E01563?style=for-the-badge&logo=Slack&logoColor=white)
-![Trello](https://img.shields.io/badge/-Trello-0079BF?style=for-the-badge&logo=Trello&logoColor=white)
-
-## Others
-
-![JUnit](https://img.shields.io/badge/junit-25A162.svg?style=for-the-badge&logo=junit5&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-
-![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![JQuery](https://img.shields.io/badge/jquery-0769AD.svg?style=for-the-badge&logo=jquery&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Nodejs](https://img.shields.io/badge/-Nodejs-339933?style=for-the-badge&logo=Node.js&logoColor=ffffff)
-![Npm](https://img.shields.io/badge/-npm-CB3837?style=for-the-badge&logo=npm)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
 <p align="center">
   <img src="assets/astro_cat.webp" width="50">
@@ -101,11 +83,11 @@
 ```dart
 import 'package:awesome.dart' as hungnm;
 
-const languages = ["Dart", "Java", "C++", "Kotlin"];
-const frameworks = ["Flutter", "Android"];
-const databases = ["SQL Server", "Cloud FireStore", "MongoDb"];
+const product = ["Specifications", "Defect triage", "Sprint planning", "Release management"];
+const mobile = ["Flutter", "Dart", "Kotlin", "Java"];
+const ai = ["Claude", "MCP", "AI-driven E2E testing"];
 
-hungnm.skills.addAll([...languages, ...frameworks, ...databases]);
+hungnm.skills.addAll([...product, ...mobile, ...ai]);
 ```
 
 <p align="center">
@@ -114,17 +96,17 @@ hungnm.skills.addAll([...languages, ...frameworks, ...databases]);
 
 <h1> Contact Me <img src="assets/handshake.webp" width="100" style="margin-bottom:-8px"/> </h1>
 
-<a target="_blank" href="https://hungnm.dev"><img src="https://img.shields.io/badge/-hungnm.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white"></img></a>
+<a target="_blank" href="https://hungnm.dev"><img alt="Website: hungnm.dev" src="https://img.shields.io/badge/-hungnm.dev-000000?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBkPSJNMTI4LDI0aDBBMTA0LDEwNCwwLDEsMCwyMzIsMTI4LDEwNC4xMiwxMDQuMTIsMCwwLDAsMTI4LDI0Wm04Ny42Miw5NkgxNzUuNzlDMTc0LDgzLjQ5LDE1OS45NCw1Ny42NywxNDguNDEsNDIuNEE4OC4xOSw4OC4xOSwwLDAsMSwyMTUuNjMsMTIwWk05Ni4yMywxMzZoNjMuNTRjLTIuMzEsNDEuNjEtMjIuMjMsNjcuMTEtMzEuNzcsNzdDMTE4LjQ1LDIwMy4xLDk4LjU0LDE3Ny42LDk2LjIzLDEzNlptMC0xNkM5OC41NCw3OC4zOSwxMTguNDYsNTIuODksMTI4LDQzYzkuNTUsOS45MywyOS40NiwzNS40MywzMS43Nyw3N1ptNTIuMTgsOTMuNmMxMS41My0xNS4yNywyNS41Ni00MS4wOSwyNy4zOC03Ny42aDM5Ljg0QTg4LjE5LDg4LjE5LDAsMCwxLDE0OC40MSwyMTMuNloiLz48L3N2Zz4%3D"></img></a>
 &emsp;
-<a target="_blank" href="https://www.linkedin.com/in/hungnm138/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"></img></a>
+<a target="_blank" href="https://www.linkedin.com/in/hungnm138/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBkPSJNMjE2LDI0SDQwQTE2LDE2LDAsMCwwLDI0LDQwVjIxNmExNiwxNiwwLDAsMCwxNiwxNkgyMTZhMTYsMTYsMCwwLDAsMTYtMTZWNDBBMTYsMTYsMCwwLDAsMjE2LDI0Wk05NiwxNzZhOCw4LDAsMCwxLTE2LDBWMTEyYTgsOCwwLDAsMSwxNiwwWk04OCw5NmExMiwxMiwwLDEsMSwxMi0xMkExMiwxMiwwLDAsMSw4OCw5NlptOTYsODBhOCw4LDAsMCwxLTE2LDBWMTQwYTIwLDIwLDAsMCwwLTQwLDB2MzZhOCw4LDAsMCwxLTE2LDBWMTEyYTgsOCwwLDAsMSwxNS43OS0xLjc4QTM2LDM2LDAsMCwxLDE4NCwxNDBaIi8%2BPC9zdmc%2B"></img></a>
 &emsp;
-<a target="_blank" href="mailto:hungnm@lecle.vn"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white"></img></a>
+<a target="_blank" href="mailto:hello@hungnm.dev"><img alt="Email: hello@hungnm.dev" src="https://img.shields.io/badge/-hello%40hungnm.dev-D14836?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBkPSJNMjI0LDQ4SDMyYTgsOCwwLDAsMC04LDhWMTkyYTE2LDE2LDAsMCwwLDE2LDE2SDIxNmExNiwxNiwwLDAsMCwxNi0xNlY1NkE4LDgsMCwwLDAsMjI0LDQ4Wm0tOCwxNDRINDBWNzQuMTlsODIuNTksNzUuNzFhOCw4LDAsMCwwLDEwLjgyLDBMMjE2LDc0LjE5VjE5MloiLz48L3N2Zz4%3D"></img></a>
 &emsp;
-<a target="_blank" href="https://twitter.com/hungnm138"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=Twitter&logoColor=white"></img></a>
+<a target="_blank" href="https://x.com/hungnm138"><img alt="X" src="https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white"></img></a>
 &emsp;
-<a target="_blank" href="https://www.instagram.com/hungnm138"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></img></a>
+<a target="_blank" href="https://www.instagram.com/hungnm138"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></img></a>
 &emsp;
-<a href="https://facebook.com/hungnm138"><img src="https://img.shields.io/badge/facebook-%2320A1F1.svg?&style=for-the-badge&logo=facebook&logoColor=white"/></a>
+<a href="https://facebook.com/hungnm138"><img alt="Facebook" src="https://img.shields.io/badge/facebook-%2320A1F1.svg?&style=for-the-badge&logo=facebook&logoColor=white"/></a>
 
 <p align="center">
   <img src="assets/divider.webp" >
@@ -141,6 +123,6 @@ print(['🥚', '🐣', '🐥', '🐔']..sort())
 ```
 
 <p align="center">
-  <a href="https://www.buymeacoffee.com/hungnm138"><img alt="Ko-fi" title="By me a coffee" src="https://img.shields.io/badge/-Buy%20me%20a%20coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" /></a><br>
-  <a href="https://www.buymeacoffee.com/hungnm138"><img alt="Build with love" title="Build with love" src="https://forthebadge.com/images/badges/built-with-love.svg" /></a>
+  <a href="https://www.buymeacoffee.com/hungnm138"><img alt="Buy me a coffee" title="Buy me a coffee" src="https://img.shields.io/badge/-Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" /></a><br>
+  <a href="https://www.buymeacoffee.com/hungnm138"><img alt="Built with love" title="Built with love" src="https://img.shields.io/badge/Built%20with-love-E25555?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiBmaWxsPSIjZmZmZmZmIj48cGF0aCBkPSJNMjQwLDEwMmMwLDcwLTEwMy43OSwxMjYuNjYtMTA4LjIxLDEyOWE4LDgsMCwwLDEtNy41OCwwQzExOS43OSwyMjguNjYsMTYsMTcyLDE2LDEwMkE2Mi4wNyw2Mi4wNywwLDAsMSw3OCw0MGMyMC42NSwwLDM4LjczLDguODgsNTAsMjMuODlDMTM5LjI3LDQ4Ljg4LDE1Ny4zNSw0MCwxNzgsNDBBNjIuMDcsNjIuMDcsMCwwLDEsMjQwLDEwMloiLz48L3N2Zz4%3D" /></a>
 </p>
