@@ -15,6 +15,8 @@
 </div>
 
 
+🌐 Portfolio: **[hungnm.dev](https://hungnm.dev)**
+
 💻 I am a Software Engineer and working at [Kaira Vietnam](https://kaira.vn) as a Product Manager currently.
 
 📚 An instructor at [Devera Academy](https://devera.vn).
@@ -112,6 +114,8 @@ hungnm.skills.addAll([...languages, ...frameworks, ...databases]);
 
 <h1> Contact Me <img src="assets/handshake.webp" width="100" style="margin-bottom:-8px"/> </h1>
 
+<a target="_blank" href="https://hungnm.dev"><img src="https://img.shields.io/badge/-hungnm.dev-000000?style=for-the-badge&logo=googlechrome&logoColor=white"></img></a>
+&emsp;
 <a target="_blank" href="https://www.linkedin.com/in/hungnm138/"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"></img></a>
 &emsp;
 <a target="_blank" href="mailto:hungnm@lecle.vn"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=Gmail&logoColor=white"></img></a>
