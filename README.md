@@ -9,6 +9,8 @@
 
 🌐 Portfolio: **[hungnm.dev](https://hungnm.dev)**
 
+🔌 Ask your AI about me: add one URL to Claude or ChatGPT and ask about my work. Setup at **[hungnm.dev/connect](https://hungnm.dev/connect)**.
+
 💼 Technical Project Manager at [Kaira Vietnam](https://kaira.vn) in Ho Chi Minh City. I turn client requests into specs, triage defects and plan releases, for client products and for our own AI products.
 
 📱 Flutter developer and mobile team lead at Lecle since 2016: 27 mobile apps shipped, six of them end to end.
