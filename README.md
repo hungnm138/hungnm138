@@ -15,7 +15,7 @@
 
 📱 Flutter developer and mobile team lead at Lecle since 2016: 27 mobile apps shipped, six of them end to end.
 
-🤖 These days I work with AI agents: an intake pipeline for client requests, AI-driven end-to-end tests, and a lab of 300+ web demos.
+🤖 These days I work with AI agents: an intake pipeline for client requests, AI-driven end-to-end tests, and a lab of 400+ web demos.
 
 👨‍🏫 I used to teach Flutter at [Devera Academy](https://devera.vn). The course sample apps are in my repos.
 
@@ -36,7 +36,7 @@
 
 <p>
   <a href="https://hungnm.dev"><img alt="Portfolio: work history, 12 app demos and a small 3D archipelago you can explore. hungnm.dev" src="assets/profile/card-portfolio.svg" width="49%"></a>
-  <a href="https://lab.hungnm.dev"><img alt="Vibe Coding Lab: 395 browser demos written by AI coding models from my own prompt library. lab.hungnm.dev" src="assets/profile/card-lab.svg" width="49%"></a>
+  <a href="https://lab.hungnm.dev"><img alt="Vibe Coding Lab: 404 browser demos written by AI coding models from my own prompt library. lab.hungnm.dev" src="assets/profile/card-lab.svg" width="49%"></a>
 </p>
 
 <p>
